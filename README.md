@@ -20,18 +20,18 @@ Also [DropGrid](https://playdropgrid.vercel.app/), a falling-block puzzle with f
 
 AI has been part of all three of my jobs, and of what I build on my own.
 
-- **A chatbot that knows the documents**: custom RAG with tool calling and workflow automation, at Digital Pylot
+- **A chatbot that knows the documents**: an assistant with RAG and tool calling that respects what each user may see, at Digital Pylot
 - **Help with hiring**: candidate evaluation and interview generation, at Softvence
-- **Answers with context**: a document assistant, at Monster Studio
+- **Answers with context**: topic suggestions and a document assistant, at Monster Studio
 - **Speech without the cloud**: [Voice Studio](https://github.com/shahadathhs/voice-studio), my open-source app, transcribes and speaks on your own computer
 
 I use Python, FastAPI, OpenAI models, local models with Ollama, and vector search.
 
 ## At work
 
-- **[Digital Pylot](https://digitalpylot.com)**, now: APIs and AI features for a CRM and CMS platform, and the Linux servers it runs on
-- **[Softvence Agency](https://softvence.agency)**: a payment engine with automated payouts, and live logistics tracking
-- **[Monster Studio](https://web.facebook.com/MonsterStudioHQ)**: a monorepo behind 20+ production websites
+- **[Digital Pylot](https://digitalpylot.com)**, now: a CRM platform, customer sites that go from domain to live, and the Linux servers underneath
+- **[Softvence Agency](https://softvence.agency)**: client projects from database to deployment, with payments and payouts, live tracking, HR and video calls
+- **[Monster Studio](https://web.facebook.com/MonsterStudioHQ)**: automated tests, a monorepo of 20+ web tools, and the CMS behind them
 
 ## Written after midnight
 
