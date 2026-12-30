@@ -36,7 +36,7 @@ I use Python, FastAPI, OpenAI models, local models with Ollama, and vector searc
 ## Written after midnight
 
 <!-- articles:start -->
-- [Practical Load Balancing with Nginx: A Lab You Can Watch Work](https://javascript.plainenglish.io/practical-load-balancing-with-nginx-a-lab-you-can-watch-work-07aad228c520)
+- [Practical Load Balancing with Nginx: A Lab You Can Watch Work](https://medium.com/@shahadathhs/practical-load-balancing-with-nginx-a-lab-you-can-watch-work-07aad228c520)
 - [Which AI Model Does What? One Ticket, Five Decisions](https://javascript.plainenglish.io/which-ai-model-does-what-one-ticket-five-decisions-c0c8755af508)
 - [Docker Explained Through a Real Backend Application](https://javascript.plainenglish.io/docker-explained-through-a-real-backend-application-4ee7a422dd38)
 - [Useful Networking Commands for Deployment &#38; Troubleshooting](https://javascript.plainenglish.io/useful-networking-commands-for-deployment-troubleshooting-30b904c59657)
